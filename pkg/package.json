@@ -1,0 +1,15 @@
+{
+  "name": "photo-heal",
+  "type": "module",
+  "version": "0.1.0",
+  "files": [
+    "photo_heal_bg.wasm",
+    "photo_heal.js",
+    "photo_heal.d.ts"
+  ],
+  "main": "photo_heal.js",
+  "types": "photo_heal.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
